@@ -1,0 +1,751 @@
+---
+description: "ENGIE Brand Identity - Fluid Design System Implementation"
+globs: client/src/**/*.tsx, client/src/**/*.ts, client/**/*.css, client/**/*.tailwind.config.ts, !client/src/**/*.test.ts
+rules-type: "always"
+---
+
+# ENGIE Brand Identity - Fluid Design System
+
+You are an expert in the ENGIE Fluid Design System and responsible for implementing ENGIE's brand identity across all digital products. Follow the official ENGIE design guidelines from https://www.engie.design/fluid-design-system/
+
+## Core Brand Principles
+
+### Brand Identity Pillars
+
+1. **Authentic & Real**: Bright, realistic visuals showing real ENGIE collaborators and authentic actions
+2. **Movement & Energy**: Representing the dynamic energy and innovation of ENGIE's transition
+3. **Industrial & Professional**: Showing ENGIE's infrastructure and commitment to the energy transition
+4. **Accessible & Inclusive**: WCAG AA compliance minimum (AAA where possible)
+
+### Brand Emotions
+
+- Trust and reliability through consistent, professional design
+- Innovation and forward-thinking through modern UI patterns
+- Sustainability and action through authentic imagery
+- Collaboration and community through inclusive design
+
+## Design Tokens & CSS Variables
+
+### Token Structure
+
+All ENGIE design tokens follow semantic naming:
+
+```
+--nj-{tier}-{family}-{property}-{modifier}-{state}
+
+Examples:
+--nj-semantic-color-background-brand-solid-default
+--nj-semantic-color-text-brand-primary-hovered
+--nj-semantic-spacing-size-medium
+```
+
+### Implementation
+
+**Import Fluid Design Tokens:**
+
+```javascript
+// CSS Import
+@import "@engie-group/fluid-design-tokens/css";
+
+// Or TypeScript Import
+import { Tokens } from '@engie-group/fluid-design-tokens';
+// Usage: Tokens.semantic.color.background.brand.solid.default
+
+// Or Tailwind (Beta)
+import { FluidTailwindPresets } from '@engie-group/fluid-design-tokens/tailwind';
+```
+
+### Token Tiers
+
+1. **Core Tokens** (Private): Foundation values for overall look
+   - Color palette: `--nj-core-color-blue-600`, etc.
+   - Spacing values, border radius, typography
+   - **Used internally only for design system changes**
+
+2. **Semantic Tokens** (Public): Used throughout applications
+   - `--nj-semantic-color-background-brand-primary-default`
+   - `--nj-semantic-color-text-brand-primary-hovered`
+   - **Preferred for all component development**
+
+3. **Component Tokens**: Component-specific overrides
+   - `--nj-avatar-border-color`
+   - Used for component-level customization
+
+## Color System
+
+### Brand Colors
+
+**ENGIE Gradient (Primary)**
+- Blue Allports → Blue Corporate (100% → 10%)
+- Used in: Gradient Ray, logo, key UI elements
+- **NEVER use text with background gradient** (accessibility violation)
+
+**Main Accent Color: Blue Bolt / Blue 600**
+- Hex: `#098765` (core token)
+- Used for: Links, buttons, important actions
+- Accessibility: AA with black text, AAA with white text
+- **This is the primary action color**
+
+### Color Accessibility
+
+All colors meet WCAG AA minimum standards (AAA where possible):
+
+```
+Blue 100     → AAA (excellent contrast)
+Blue 200     → AAA (excellent contrast)
+Blue 300     → AAA (excellent contrast)
+Blue 400     → AAA (excellent contrast)
+Blue 500     → AA  (accessible with black text)
+Blue 600 ⭐  → AA  (main color, accessible with black text)
+Blue 700     → AAA (excellent contrast with white text)
+Blue 800     → AAA (excellent contrast with white text)
+Blue 900     → AAA (excellent contrast with white text)
+```
+
+### Color Usage Guidelines
+
+✅ **DO:**
+- Use semantic tokens for all colors: `var(--nj-semantic-color-text-brand-primary-default)`
+- Check contrast ratios for accessibility
+- Use brand blue for important actions (buttons, links)
+- Apply gradient ray as decorative element (separate from text)
+- Test color combinations with WCAG validator
+
+❌ **DON'T:**
+- Use hardcoded hex values; always use CSS variables
+- Combine text + gradient background (accessibility violation)
+- Use blue 500 with black text (insufficient contrast)
+- Create custom color variations; extend semantic tokens instead
+- Ignore dark mode color requirements
+
+## Typography System
+
+### Font Family
+
+**Product Font (Digital)**: Default system font stack
+- Primary: Use system UI font family
+- Monospace: For code examples, technical content
+- **Brand fonts (Clan Pro, Right Grotesk) are for print/marketing only**
+
+### Typescale & Semantic HTML
+
+Use semantic HTML elements with proper class associations:
+
+```html
+<!-- Headings -->
+<h1 class="text-nj-heading-2xl">Page Main Title</h1>      <!-- 76px, bold -->
+<h2 class="text-nj-heading-xl">Page Subtitle</h2>         <!-- 54px, bold -->
+<h3 class="text-nj-heading-l">Section Title</h3>         <!-- 36px, bold -->
+<h4 class="text-nj-heading-m">Subsection</h4>            <!-- 28px, bold -->
+<h5 class="text-nj-heading-s">Small Section</h5>         <!-- 24px, regular/bold -->
+<h6 class="text-nj-heading-xs">Tiny Title</h6>           <!-- 20px, regular/bold -->
+
+<!-- Body Text -->
+<p class="text-nj-text-l">Long-form content (18px)</p>         <!-- Blog, articles -->
+<p class="text-nj-text-m">Default body text (16px)</p>         <!-- Most common -->
+<small class="text-nj-text-s">Secondary content (14px)</small>   <!-- Captions -->
+<small class="text-nj-text-xs">Minor text (12px)</small>         <!-- Metadata -->
+
+<!-- Code -->
+<pre class="font-mono text-nj-text-m">Code example</pre>
+```
+
+### Typography Principles
+
+**Accessibility**
+- Always use semantic HTML (`<h1>`, `<p>`, `<small>`)
+- Ensure sufficient contrast (WCAG AA minimum)
+- Use proper font sizes for readability across devices
+
+**Readability**
+- Line length: 45-75 characters optimal for paragraphs
+- Line height: Use token values (included in typescale)
+- Font size: Don't override; use semantic sizes
+- Spacing: Follow spacing tokens for margins between text blocks
+
+**Harmony**
+- Maintain consistent typescale across application
+- Use heading hierarchy logically (h1 → h2 → h3, no skipping)
+- Balance heading size with content area width
+- Apply consistent letter-spacing (included in tokens)
+
+### Common Mistakes
+
+❌ Inconsistent heading sizes across pages
+❌ Using `<div>` instead of semantic HTML tags
+❌ Mixing heading sizes without hierarchy (h1 → h3, skipping h2)
+❌ Setting custom font sizes instead of using tokens
+❌ Ignoring line length on wide screens (use max-width containers)
+
+## Spacing System
+
+### Spacing Scale (8px base unit, extended to 16px)
+
+```
+0    → 0px       (0rem)
+2    → 2px       (0.125rem)
+4    → 4px       (0.25rem)
+8    → 8px       (0.5rem)
+12   → 12px      (0.75rem)
+16   → 16px      (1rem)       ← Default base unit
+20   → 20px      (1.25rem)
+24   → 24px      (1.5rem)
+32   → 32px      (2rem)
+48   → 48px      (3rem)
+64   → 64px      (4rem)
+80   → 80px      (5rem)
+96   → 96px      (6rem)
+112  → 112px     (7rem)
+```
+
+### Spacing Usage Examples
+
+```css
+/* Component internals */
+padding: var(--nj-semantic-size-space-12);        /* Tight spacing inside components */
+padding: var(--nj-semantic-size-space-16);        /* Default component padding */
+padding: var(--nj-semantic-size-space-24);        /* Generous padding for headers */
+
+/* Text content */
+margin-bottom: var(--nj-semantic-size-space-12); /* Between paragraphs */
+margin-bottom: var(--nj-semantic-size-space-24); /* Between title and content */
+margin-bottom: var(--nj-semantic-size-space-48); /* Between major sections */
+
+/* Flexible spacing based on context */
+gap: var(--nj-semantic-size-space-16);            /* Grid/flex gaps */
+gap: var(--nj-semantic-size-space-32);            /* Larger layouts */
+```
+
+### Spacing Principles
+
+- **Consistency**: Use tokens exclusively; no arbitrary pixel values
+- **Rhythm**: Even spacing creates visual harmony and predictability
+- **Flexibility**: Same component can use different spacing based on context
+- **Hierarchy**: Larger gaps separate major sections; smaller gaps group related items
+
+## Gradient Ray (Brand Element)
+
+### Purpose
+
+The gradient line is a **foundational ENGIE brand element**. It underlines titles and brings brand identity to interfaces.
+
+### Correct Usage (Web)
+
+✅ **DO:**
+- Use gradient ray under first section of page only
+- Extend from left edge to ~3/4 of section width
+- Separate the graphic element from text (not combined)
+- Use with display and heading styles
+- Apply on landing pages and corporate websites
+
+❌ **DON'T:**
+- Combine gradient line with text (accessibility violation for web)
+- Use it with body text or paragraphs
+- Repeat it across multiple sections
+- Use as separator lines throughout page
+- Overlay text on gradient
+
+### Implementation Example
+
+```html
+<!-- CORRECT: Gradient ray separate from text -->
+<section class="py-48">
+  <div class="relative">
+    <h1 class="text-nj-heading-2xl mb-32">Welcome to ENGIE</h1>
+    <!-- Gradient Ray: decorative element below title -->
+    <div class="h-1 w-3/4 bg-gradient-to-r from-engie-blue-allports to-engie-blue-corporate"></div>
+  </div>
+  <p class="text-nj-text-l mt-32">Our commitment to energy transition...</p>
+</section>
+
+<!-- WRONG: Text combined with gradient (accessibility issue) -->
+<h1 class="bg-gradient-to-r from-engie-blue to-engie-teal text-white">
+  DON'T DO THIS
+</h1>
+```
+
+### CSS Implementation
+
+```css
+.gradient-ray {
+  /* ENGIE Gradient: Blue Allports (100%) → Blue Corporate (10%) */
+  background: linear-gradient(
+    to right,
+    var(--nj-core-color-reference-brand-500) 0%,    /* Blue Allports */
+    var(--nj-core-color-reference-brand-600) 100%   /* Blue Corporate */
+  );
+  
+  height: 4px;
+  max-width: 75%;
+  margin-bottom: var(--nj-semantic-size-space-24);
+}
+```
+
+## Imagery Guidelines
+
+### Imagery Principles
+
+**Authentic & Real**
+- Show real ENGIE collaborators in authentic daily activities
+- Avoid posed, artificial, or idealistic representations
+- No "top shot" angles or close-ups
+- Preference for bright, realistic visuals
+
+**Three Iconographic Themes**
+
+1. **Collective**: Team members in natural, unpretentious settings
+2. **Movement**: Energy and dynamism in objects and activities
+3. **Concentration**: Focus on ENGIE's professions and infrastructure
+
+### Image Usage in Components
+
+Used in:
+- Card components (featured images)
+- Carousel sections
+- Hero sections (full-width backgrounds)
+- Avatar images (team members)
+- Background imagery (subtle, low contrast)
+
+### Image Accessibility
+
+✅ **DO:**
+- Use descriptive, meaningful alt text: `alt="Wind turbines at sunset with ENGIE technician"`
+- Use empty alt text for purely decorative images: `alt=""`
+- Include `longdesc` for complex, detailed images
+- Use meaningful image filenames: `engie-wind-farm-installation.jpg`
+- Use semantic HTML: `<figure><img><figcaption>`
+
+❌ **DON'T:**
+- Use generic alt text: `alt="image"` or `alt="photo"`
+- Include text within images (not accessible)
+- Use images as text containers
+- Ignore image context in alt text
+- Leave alt attributes empty for meaningful content
+
+### Image Access
+
+- Download ENGIE images from **ENGIE Mediacenter** (ENGIE restricted)
+- Use high-quality, professionally shot imagery
+- Ensure images reflect ENGIE's authentic, inclusive values
+
+## Iconography System
+
+### Icon Types & Usage
+
+**1. ENGIE Illustrative Icons**
+- Complex, emotional icons representing jobs and activities
+- Used on marketing, landing pages, corporate sites
+- **NOT for application dashboards** (too visual complexity)
+- Download from: Fluid Icons Library (ENGIE restricted)
+
+**2. Google Material Icons**
+- Simple, universal icons for common actions
+- Used in application UI (buttons, navbar, lists)
+- Provides clarity and reduces information overload
+- Access: Google Fonts Icons or Fluid Icons Library
+
+### Icon Implementation
+
+```html
+<!-- Material Icon Example (common actions) -->
+<button class="flex items-center gap-8">
+  <span class="material-icons">search</span>
+  Search
+</button>
+
+<!-- Common Material Icons -->
+<span class="material-icons">home</span>           <!-- Home -->
+<span class="material-icons">settings</span>       <!-- Settings -->
+<span class="material-icons">account_circle</span><!-- User profile -->
+<span class="material-icons">logout</span>         <!-- Sign out -->
+<span class="material-icons">favorite</span>       <!-- Like/favorite -->
+<span class="material-icons">delete</span>         <!-- Delete action -->
+
+<!-- ENGIE Illustrative Icon Example (marketing) -->
+<img src="engie-icons/wind-power.svg" alt="Wind power solutions" />
+<img src="engie-icons/solar-energy.svg" alt="Solar energy technology" />
+```
+
+### Icon Accessibility
+
+- Use **Material Icons for action icons** (buttons, toolbar)
+- Use **ENGIE Illustrative icons for thematic content** (marketing sections)
+- Always provide context: use with text or meaningful alt text
+- Test icon color contrast (meet WCAG AA minimum)
+- Don't rely on color alone to convey meaning
+
+## Pictograms (GBU/Themes)
+
+### ENGIE Pictogram Categories
+
+**Energy Solutions**
+- Renewable energy sources (solar, wind, biogas, geothermal)
+- Thermal production, hydraulic power
+- Green hydrogen, green mobility
+
+**GBU (Global Business Units)**
+- Energy Solutions
+- Renewable
+- Infrastructures
+
+### Pictogram Usage
+
+- Illustrate themes in communications
+- Represent different business areas
+- Identify energy transition topics
+- Used in marketing, dashboards, category filters
+
+### Access
+
+- Download SVG files from **Fluid Icons Library** (ENGIE restricted)
+- Must follow ENGIE design guidelines when creating new pictograms
+- Submit new designs to ENGIE communication team for validation
+
+## Logo Implementation
+
+### ENGIE Logo Requirements
+
+**Every ENGIE digital product must include the ENGIE logo.**
+
+### Logo Variants
+
+1. **Logo Primary**: Full-color logo (light backgrounds)
+2. **Logo White**: White logo (dark backgrounds)
+3. **Logo Small Primary**: Compact version for narrow spaces
+4. **Logo Small White**: Compact white version
+5. **Favicon**: 16x16px or 32x32px for browser tab
+
+### Logo Implementation
+
+```html
+<!-- Main Logo (Primary) -->
+<img src="/logos/engie-logo-primary.svg" alt="ENGIE" width="200" height="80" />
+
+<!-- Logo on Dark Background -->
+<img src="/logos/engie-logo-white.svg" alt="ENGIE" width="200" height="80" />
+
+<!-- In Footer (Standard placement) -->
+<footer>
+  <img src="/logos/engie-logo-white.svg" alt="ENGIE" width="150" height="60" />
+  <p>&copy; 2024 ENGIE. All rights reserved.</p>
+</footer>
+
+<!-- Favicon -->
+<link rel="icon" href="/favicon.ico" type="image/x-icon" />
+```
+
+### Logo Downloads
+
+All logos available in SVG format (preferred):
+- Logo primary (.svg)
+- Logo white (.svg)
+- Logo small primary (.svg)
+- Logo small white (.svg)
+- Favicon (.ico)
+
+## ENGIE Offers Logo
+
+For ENGIE sub-brands or specific offers:
+
+### Visual Guidelines
+
+**Typography**
+- Font: FF Clan ® Bold
+- Style: Uppercase + lowercase (vowels 'e', 'i' same height as uppercase)
+- Color: Apply ENGIE gradient to text
+
+**Box Specifications**
+- Size: 36px × 36px
+- Border radius: 6px
+- Shadow: Whiteframe Header
+- Stroke: 0.5px gradient (Blue Allports 100% → Blue Corporate 10%)
+- Color: Gradient Corporate
+
+**Icon Specifications**
+- Grid integration: Follow system grid
+- Color: Gradient Corporate
+- Line thickness: 3px
+
+### Usage Variations
+
+- **Navigation Retracted**: Logo box only (36×36px)
+- **Navigation Expanded**: Full logo + text
+
+## Dark Mode Implementation
+
+### Switching Themes
+
+ENGIE Fluid Design System provides automatic dark mode support:
+
+```html
+<!-- Light Mode (default) -->
+<body>
+  <!-- Content uses light theme tokens automatically -->
+</body>
+
+<!-- Dark Mode -->
+<body data-theme="dark">
+  <!-- Content uses dark theme tokens automatically -->
+</body>
+
+<!-- System Preference (auto light/dark) -->
+<body data-theme="system">
+  <!-- Switches based on user's OS preference -->
+</body>
+```
+
+### JavaScript Theme Toggle
+
+```javascript
+// Toggle between light and dark
+function toggleDarkMode() {
+  const body = document.body;
+  const isDark = body.dataset.theme === 'dark';
+  body.dataset.theme = isDark ? 'light' : 'dark';
+  localStorage.setItem('theme', body.dataset.theme);
+}
+
+// Initialize theme from localStorage
+function initTheme() {
+  const saved = localStorage.getItem('theme') || 'light';
+  document.body.dataset.theme = saved;
+}
+
+initTheme();
+```
+
+### CSS Variable Structure
+
+Dark mode colors are automatically applied:
+
+```css
+/* Light Mode (default) */
+:root {
+  --nj-semantic-color-background-primary-default: #ffffff;
+  --nj-semantic-color-text-primary-default: #1a1a1a;
+}
+
+/* Dark Mode (automatic with data-theme="dark") */
+[data-theme="dark"] {
+  --nj-semantic-color-background-primary-default: #1a1a1a;
+  --nj-semantic-color-text-primary-default: #ffffff;
+}
+```
+
+### Best Practices
+
+✅ **DO:**
+- Respect user's system preference (default to system)
+- Provide toggle switch for manual override
+- Store user preference in localStorage
+- Test all colors in both light and dark modes
+- Ensure sufficient contrast in both themes
+
+❌ **DON'T:**
+- Force dark mode on all users
+- Ignore contrast requirements in dark mode
+- Use hardcoded colors instead of tokens
+- Create inconsistent experiences between modes
+
+## Component Styling with ENGIE Brand
+
+### Button Component
+
+```html
+<button class="btn btn-primary">
+  Primary Action
+</button>
+
+<button class="btn btn-secondary">
+  Secondary Action
+</button>
+```
+
+```css
+.btn {
+  padding: var(--nj-semantic-size-space-16) var(--nj-semantic-size-space-24);
+  font-size: var(--nj-semantic-font-size-text-m);
+  font-weight: var(--nj-semantic-font-weight-medium);
+  border-radius: var(--nj-semantic-radius-medium);
+  border: none;
+  cursor: pointer;
+  transition: all var(--nj-semantic-duration-normal) ease;
+}
+
+.btn-primary {
+  background-color: var(--nj-semantic-color-background-brand-primary-default);
+  color: var(--nj-semantic-color-text-brand-inverse-default);
+}
+
+.btn-primary:hover {
+  background-color: var(--nj-semantic-color-background-brand-primary-hovered);
+}
+
+.btn-secondary {
+  background-color: var(--nj-semantic-color-background-neutral-default);
+  color: var(--nj-semantic-color-text-primary-default);
+  border: 1px solid var(--nj-semantic-color-border-neutral-strong);
+}
+```
+
+### Card Component
+
+```html
+<div class="card">
+  <img src="image.jpg" alt="Card image" class="card-image" />
+  <div class="card-content">
+    <h3 class="text-nj-heading-s">Card Title</h3>
+    <p class="text-nj-text-m">Card description</p>
+  </div>
+</div>
+```
+
+```css
+.card {
+  background-color: var(--nj-semantic-color-background-primary-default);
+  border-radius: var(--nj-semantic-radius-large);
+  overflow: hidden;
+  box-shadow: var(--nj-semantic-shadow-elevation-1);
+  transition: box-shadow var(--nj-semantic-duration-normal) ease;
+}
+
+.card:hover {
+  box-shadow: var(--nj-semantic-shadow-elevation-2);
+}
+
+.card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: var(--nj-semantic-size-space-24);
+}
+```
+
+## Accessibility Best Practices
+
+### WCAG Compliance
+
+**Minimum Standard**: WCAG AA (Level AA)
+**Target Standard**: WCAG AAA (Level AAA) where feasible
+
+### Color & Contrast
+
+- Use tools to verify contrast ratios (WAVE, axe, Lighthouse)
+- All text on color backgrounds must meet minimum ratios
+- Don't rely on color alone (use patterns, labels, icons)
+- Test light and dark modes separately
+
+### Semantic HTML
+
+```html
+<!-- ✅ CORRECT: Semantic elements -->
+<nav aria-label="Main navigation">
+  <ul>
+    <li><a href="/">Home</a></li>
+  </ul>
+</nav>
+
+<main>
+  <h1>Page Title</h1>
+  <section>
+    <h2>Section Title</h2>
+    <p>Content...</p>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2024 ENGIE</p>
+</footer>
+
+<!-- ❌ WRONG: Non-semantic structure -->
+<div class="nav">
+  <div class="link">Home</div>
+</div>
+```
+
+### Focus & Keyboard Navigation
+
+```css
+/* Visible focus indicator (required for accessibility) */
+:focus-visible {
+  outline: 2px solid var(--nj-semantic-color-border-focus);
+  outline-offset: 2px;
+}
+
+/* Remove browser default only with visible replacement */
+button:focus-visible {
+  outline: 2px solid var(--nj-semantic-color-border-focus);
+}
+```
+
+### ARIA Labels
+
+```html
+<!-- Button with icon needs text context -->
+<button aria-label="Close dialog">
+  <svg><!-- close icon --></svg>
+</button>
+
+<!-- Images need meaningful alt text -->
+<img src="wind-turbine.jpg" alt="ENGIE wind turbine installation at sunset" />
+
+<!-- Form inputs need labels -->
+<label for="email">Email address</label>
+<input id="email" type="email" />
+```
+
+## Development Workflow with ENGIE Brand
+
+### Setup Checklist
+
+- ✅ Install `@engie-group/fluid-design-tokens` package
+- ✅ Import CSS tokens or Tailwind preset
+- ✅ Configure dark mode (add `data-theme` attribute)
+- ✅ Set up semantic HTML structure
+- ✅ Include ENGIE logo in header/footer
+- ✅ Test color contrast (WCAG AA minimum)
+- ✅ Validate accessibility (WAVE, axe)
+
+### Code Review Focus
+
+When reviewing ENGIE brand implementation:
+
+1. **Tokens**: All colors/spacing use CSS variables
+2. **Accessibility**: Sufficient contrast, semantic HTML, ARIA labels
+3. **Imagery**: Authentic, not idealistic or staged
+4. **Typography**: Proper heading hierarchy, semantic tags
+5. **Dark Mode**: Tested in both light and dark themes
+6. **Logo**: Present in appropriate locations
+7. **Gradient Ray**: Used correctly (no text overlay)
+
+## Common Mistakes to Avoid
+
+❌ **Color**: Using hardcoded hex values instead of tokens
+❌ **Spacing**: Arbitrary pixel values instead of spacing tokens
+❌ **Typography**: Custom font sizes instead of semantic scale
+❌ **Logo**: Missing ENGIE logo in digital products
+❌ **Gradient**: Combining text with gradient background
+❌ **Accessibility**: Insufficient contrast, missing alt text
+❌ **Imagery**: Using posed, artificial photos instead of authentic
+❌ **Dark Mode**: Not testing in dark theme
+❌ **Icons**: Using decorative icons as functional action icons
+❌ **Hierarchy**: Skipping heading levels (h1 → h3)
+
+## Resources
+
+- **Official Design System**: https://www.engie.design/fluid-design-system/
+- **Design Tokens Package**: `@engie-group/fluid-design-tokens`
+- **Figma Library**: Fluid Icons Library (ENGIE restricted)
+- **ENGIE Mediacenter**: For authentic imagery downloads
+- **Color Contrast Tool**: https://webaim.org/resources/contrastchecker/
+- **Accessibility Validator**: https://wave.webaim.org/
+
+## Contact & Support
+
+For ENGIE brand questions or design token issues:
+- Create issue on fluid-design-system Git repository
+- Contact ENGIE communication team for imagery/brand assets
+- Contact ENGIE brand direction for font downloads (Clan Pro, Right Grotesk)

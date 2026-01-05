@@ -1,0 +1,21 @@
+{
+  "name": "ENGIE Data Intelligence Marketplace",
+  "short_name": "ENGIE Data",
+  "description": "Access premium energy industry data and analytics",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#007acd",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

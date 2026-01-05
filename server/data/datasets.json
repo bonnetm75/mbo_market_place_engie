@@ -1,0 +1,700 @@
+[
+  {
+    "id": "1",
+    "dpIdentifier": "ENGIE-DP-001",
+    "title": "European Power Grid Load Analytics 2023-2024",
+    "category": "GAS_POWER_NETWORKS",
+    "description": "Comprehensive dataset containing hourly power grid load data across European markets, including peak demand patterns, load balancing metrics, and regional consumption trends powered by ENGIE Grid Intelligence.",
+    "valueProposition": "Unlock insights from European Power Grid Load Analytics 2023-2024 to drive business decisions.",
+    "provider": {
+      "id": "1",
+      "name": "ENGIE Grid Solutions",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "HOURLY",
+    "lastUpdated": "2024-03-15",
+    "downloadCount": 3420,
+    "qualityScore": 96,
+    "rating": 4.8,
+    "ratingsCount": 156,
+    "sampleAvailable": true,
+    "sampleUrl": "engie_marketplace.power_grid_load",
+    "previewImage": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800",
+    "tags": [
+      "power grid",
+      "load balancing",
+      "demand forecasting",
+      "Europe",
+      "utilities"
+    ],
+    "trending": true,
+    "consumerPersona": ["DATA_SPECIALIST"],
+    "curatedProducts": {
+      "dataset": "engie_catalog.power_grid_load_europe",
+      "dashboards": [
+        {
+          "title": "Grid Load Monitor",
+          "description": "Real-time visualization of power grid load across regions",
+          "url": "/dashboards/grid-load",
+          "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400"
+        }
+      ],
+      "genies": [
+        {
+          "title": "Load Forecasting Genie",
+          "description": "AI-powered demand prediction assistant",
+          "url": "/genies/load-forecast",
+          "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2",
+    "dpIdentifier": "ENGIE-DP-002",
+    "title": "Renewable Energy Production - Wind & Solar",
+    "category": "ELECTRICITY_GENERATION",
+    "description": "Detailed production data from wind farms and solar installations across ENGIE assets, including capacity factors, weather correlations, and generation efficiency metrics with ENGIE Renewable Intelligence.",
+    "valueProposition": "Unlock insights from Renewable Energy Production - Wind & Solar to drive business decisions.",
+    "provider": {
+      "id": "2",
+      "name": "ENGIE Renewables",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "HOURLY",
+    "lastUpdated": "2024-03-14",
+    "downloadCount": 4150,
+    "qualityScore": 98,
+    "rating": 4.9,
+    "ratingsCount": 203,
+    "sampleAvailable": true,
+    "sampleUrl": "engie_marketplace.renewable_production",
+    "previewImage": "https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=800",
+    "tags": [
+      "renewable",
+      "wind power",
+      "solar",
+      "green energy",
+      "sustainability"
+    ],
+    "trending": true,
+    "consumerPersona": ["DATA_CITIZEN", "DATA_SPECIALIST"],
+    "curatedProducts": {
+      "dataset": "engie_catalog.renewable_production",
+      "dashboards": [
+        {
+          "title": "Renewable Production Dashboard",
+          "description": "Track wind and solar generation in real-time",
+          "url": "/dashboards/renewables",
+          "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=400"
+        }
+      ]
+    }
+  },
+  {
+    "id": "3",
+    "dpIdentifier": "ENGIE-DP-003",
+    "title": "Industrial Energy Consumption Benchmarks",
+    "category": "CUSTOMER_CONSUMPTION",
+    "description": "Comprehensive energy consumption benchmarks for industrial facilities, including manufacturing plants, data centers, and logistics hubs with ENGIE Industrial Efficiency insights.",
+    "valueProposition": "Unlock insights from Industrial Energy Consumption Benchmarks to drive business decisions.",
+    "provider": {
+      "id": "3",
+      "name": "ENGIE Industrial Solutions",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "DAILY",
+    "lastUpdated": "2024-03-13",
+    "downloadCount": 1890,
+    "qualityScore": 94,
+    "rating": 4.7,
+    "ratingsCount": 89,
+    "sampleAvailable": true,
+    "sampleUrl": null,
+    "previewImage": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800",
+    "tags": [
+      "industrial",
+      "consumption",
+      "efficiency",
+      "benchmarking",
+      "manufacturing"
+    ],
+    "trending": false,
+    "consumerPersona": ["DATA_CITIZEN"],
+    "curatedProducts": null
+  },
+  {
+    "id": "4",
+    "dpIdentifier": "ENGIE-DP-004",
+    "title": "Carbon Emissions & Footprint Analytics",
+    "category": "CLIMATE_DECARBONIZATION",
+    "description": "Detailed carbon emissions data by sector, facility, and energy source with scope 1, 2, and 3 breakdowns powered by ENGIE Sustainability Intelligence.",
+    "valueProposition": "Unlock insights from Carbon Emissions & Footprint Analytics to drive business decisions.",
+    "provider": {
+      "id": "4",
+      "name": "ENGIE Sustainability",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "MONTHLY",
+    "lastUpdated": "2024-03-01",
+    "downloadCount": 2890,
+    "qualityScore": 95,
+    "rating": 4.8,
+    "ratingsCount": 167,
+    "sampleAvailable": true,
+    "sampleUrl": null,
+    "previewImage": "https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?w=800",
+    "tags": [
+      "carbon",
+      "emissions",
+      "sustainability",
+      "ESG",
+      "climate"
+    ],
+    "trending": false,
+    "curatedProducts": {
+      "apps": [
+        {
+          "title": "Carbon Calculator",
+          "description": "Calculate and track your carbon footprint",
+          "url": "/apps/carbon-calc",
+          "image": "https://images.unsplash.com/photo-1569163139599-0f4517e36f51?w=400"
+        }
+      ]
+    }
+  },
+  {
+    "id": "5",
+    "dpIdentifier": "ENGIE-DP-005",
+    "title": "European Energy Market Prices - Spot & Futures",
+    "category": "ENERGY_TRADING",
+    "description": "Real-time and historical energy market pricing data including spot prices, futures contracts, and price volatility analysis with ENGIE Trading Intelligence.",
+    "valueProposition": "Unlock insights from European Energy Market Prices - Spot & Futures to drive business decisions.",
+    "provider": {
+      "id": "5",
+      "name": "ENGIE Trading",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "REAL_TIME",
+    "lastUpdated": "2024-03-15",
+    "downloadCount": 5670,
+    "qualityScore": 99,
+    "rating": 4.9,
+    "ratingsCount": 234,
+    "sampleAvailable": true,
+    "sampleUrl": null,
+    "previewImage": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800",
+    "tags": [
+      "market prices",
+      "trading",
+      "spot",
+      "futures",
+      "volatility"
+    ],
+    "trending": false,
+    "curatedProducts": null
+  },
+  {
+    "id": "6",
+    "dpIdentifier": "ENGIE-DP-006",
+    "title": "Smart Meter Consumption Patterns - Residential",
+    "category": "CUSTOMER_CONSUMPTION",
+    "description": "Aggregated smart meter data showing residential energy consumption patterns, peak usage times, and seasonal variations with ENGIE Customer Insights.",
+    "valueProposition": "Unlock insights from Smart Meter Consumption Patterns - Residential to drive business decisions.",
+    "provider": {
+      "id": "6",
+      "name": "ENGIE Home Solutions",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "HOURLY",
+    "lastUpdated": "2024-03-15",
+    "downloadCount": 2340,
+    "qualityScore": 93,
+    "rating": 4.6,
+    "ratingsCount": 112,
+    "sampleAvailable": true,
+    "sampleUrl": null,
+    "previewImage": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+    "tags": [
+      "smart meter",
+      "residential",
+      "consumption",
+      "IoT",
+      "analytics"
+    ],
+    "trending": false,
+    "curatedProducts": null
+  },
+  {
+    "id": "7",
+    "dpIdentifier": "ENGIE-DP-007",
+    "title": "Energy Storage & Battery Performance Data",
+    "category": "ELECTRICITY_GENERATION",
+    "description": "Battery storage performance metrics including charge/discharge cycles, efficiency rates, degradation patterns, and grid services contribution with ENGIE Storage Intelligence.",
+    "valueProposition": "Unlock insights from Energy Storage & Battery Performance Data to drive business decisions.",
+    "provider": {
+      "id": "7",
+      "name": "ENGIE Storage Solutions",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "HOURLY",
+    "lastUpdated": "2024-03-14",
+    "downloadCount": 1560,
+    "qualityScore": 95,
+    "rating": 4.7,
+    "ratingsCount": 78,
+    "sampleAvailable": true,
+    "sampleUrl": null,
+    "previewImage": "https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?w=800",
+    "tags": [
+      "battery",
+      "storage",
+      "energy storage",
+      "grid services",
+      "flexibility"
+    ],
+    "trending": false,
+    "curatedProducts": null
+  },
+  {
+    "id": "8",
+    "dpIdentifier": "ENGIE-DP-008",
+    "title": "EV Charging Station Analytics - Europe",
+    "category": "MOBILITY_EV",
+    "description": "Electric vehicle charging station usage data including session durations, energy delivered, peak times, and geographic distribution with ENGIE eMobility Intelligence.",
+    "valueProposition": "Unlock insights from EV Charging Station Analytics - Europe to drive business decisions.",
+    "provider": {
+      "id": "8",
+      "name": "ENGIE eMobility",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "HOURLY",
+    "lastUpdated": "2024-03-15",
+    "downloadCount": 2890,
+    "qualityScore": 96,
+    "rating": 4.8,
+    "ratingsCount": 145,
+    "sampleAvailable": true,
+    "sampleUrl": null,
+    "previewImage": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=800",
+    "tags": [
+      "EV",
+      "charging",
+      "electric vehicles",
+      "mobility",
+      "infrastructure"
+    ],
+    "trending": false,
+    "curatedProducts": {
+      "dashboards": [
+        {
+          "title": "EV Charging Network Dashboard",
+          "description": "Monitor charging station utilization and performance",
+          "url": "/dashboards/ev-charging",
+          "image": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=400"
+        }
+      ]
+    }
+  },
+  {
+    "id": "9",
+    "dpIdentifier": "ENGIE-DP-009",
+    "title": "Natural Gas Flow & Infrastructure Data",
+    "category": "GAS_POWER_NETWORKS",
+    "description": "Natural gas pipeline flow data, storage levels, and infrastructure capacity across European gas networks with ENGIE Gas Intelligence.",
+    "valueProposition": "Unlock insights from Natural Gas Flow & Infrastructure Data to drive business decisions.",
+    "provider": {
+      "id": "9",
+      "name": "ENGIE Gas Networks",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "DAILY",
+    "lastUpdated": "2024-03-15",
+    "downloadCount": 1780,
+    "qualityScore": 94,
+    "rating": 4.6,
+    "ratingsCount": 98,
+    "sampleAvailable": true,
+    "sampleUrl": null,
+    "previewImage": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+    "tags": [
+      "gas",
+      "pipeline",
+      "infrastructure",
+      "storage",
+      "LNG"
+    ],
+    "trending": false,
+    "curatedProducts": null
+  },
+  {
+    "id": "10",
+    "dpIdentifier": "ENGIE-DP-010",
+    "title": "Building Energy Performance Certificates",
+    "category": "DECENTRALIZED_ENERGY",
+    "description": "Energy performance data for commercial and residential buildings including ratings, consumption benchmarks, and improvement recommendations with ENGIE Building Intelligence.",
+    "valueProposition": "Unlock insights from Building Energy Performance Certificates to drive business decisions.",
+    "provider": {
+      "id": "10",
+      "name": "ENGIE Building Solutions",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "MONTHLY",
+    "lastUpdated": "2024-02-28",
+    "downloadCount": 1230,
+    "qualityScore": 91,
+    "rating": 4.5,
+    "ratingsCount": 67,
+    "sampleAvailable": true,
+    "sampleUrl": null,
+    "previewImage": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800",
+    "tags": [
+      "buildings",
+      "energy efficiency",
+      "certificates",
+      "real estate",
+      "retrofit"
+    ],
+    "trending": false,
+    "curatedProducts": null
+  },
+  {
+    "id": "11",
+    "dpIdentifier": "ENGIE-DP-011",
+    "title": "Energy Procurement & Contract Analytics",
+    "category": "PROCUREMENT",
+    "description": "Energy procurement data including contract terms, pricing structures, supplier performance, and market benchmarks with ENGIE Procurement Intelligence.",
+    "valueProposition": "Unlock insights from Energy Procurement & Contract Analytics to drive business decisions.",
+    "provider": {
+      "id": "11",
+      "name": "ENGIE Procurement",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "MONTHLY",
+    "lastUpdated": "2024-03-10",
+    "downloadCount": 890,
+    "qualityScore": 93,
+    "rating": 4.7,
+    "ratingsCount": 45,
+    "sampleAvailable": false,
+    "sampleUrl": null,
+    "previewImage": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800",
+    "tags": [
+      "procurement",
+      "contracts",
+      "suppliers",
+      "pricing",
+      "sourcing"
+    ],
+    "trending": false,
+    "curatedProducts": null
+  },
+  {
+    "id": "12",
+    "dpIdentifier": "ENGIE-DP-012",
+    "title": "Energy Financial Performance Data",
+    "category": "FINANCE",
+    "description": "Financial performance metrics for energy assets including revenue, costs, margins, and investment returns with ENGIE Finance Intelligence.",
+    "valueProposition": "Unlock insights from Energy Financial Performance Data to drive business decisions.",
+    "provider": {
+      "id": "12",
+      "name": "ENGIE Finance",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "QUARTERLY",
+    "lastUpdated": "2024-01-31",
+    "downloadCount": 1120,
+    "qualityScore": 97,
+    "rating": 4.8,
+    "ratingsCount": 56,
+    "sampleAvailable": false,
+    "sampleUrl": null,
+    "previewImage": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=800",
+    "tags": [
+      "finance",
+      "revenue",
+      "costs",
+      "margins",
+      "investments"
+    ],
+    "trending": false,
+    "curatedProducts": null
+  },
+  {
+    "id": "13",
+    "dpIdentifier": "ENGIE-DP-013",
+    "title": "Workforce & HR Analytics - Energy Sector",
+    "category": "HUMAN_RESOURCES",
+    "description": "Human resources data including workforce composition, skills distribution, training metrics, and employee engagement with ENGIE HR Intelligence.",
+    "valueProposition": "Unlock insights from Workforce & HR Analytics - Energy Sector to drive business decisions.",
+    "provider": {
+      "id": "13",
+      "name": "ENGIE Human Resources",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "MONTHLY",
+    "lastUpdated": "2024-02-29",
+    "downloadCount": 560,
+    "qualityScore": 89,
+    "rating": 4.4,
+    "ratingsCount": 34,
+    "sampleAvailable": false,
+    "sampleUrl": null,
+    "previewImage": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800",
+    "tags": [
+      "HR",
+      "workforce",
+      "skills",
+      "training",
+      "employees"
+    ],
+    "trending": false,
+    "curatedProducts": null
+  },
+  {
+    "id": "14",
+    "dpIdentifier": "ENGIE-DP-014",
+    "title": "Health, Safety & Environment (HSE) Metrics",
+    "category": "HEALTH_SAFETY",
+    "description": "Comprehensive HSE data including incident rates, safety compliance, environmental impact metrics, and audit results with ENGIE HSE Intelligence.",
+    "valueProposition": "Unlock insights from Health, Safety & Environment (HSE) Metrics to drive business decisions.",
+    "provider": {
+      "id": "14",
+      "name": "ENGIE HSE",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "MONTHLY",
+    "lastUpdated": "2024-03-01",
+    "downloadCount": 1450,
+    "qualityScore": 94,
+    "rating": 4.6,
+    "ratingsCount": 78,
+    "sampleAvailable": true,
+    "sampleUrl": null,
+    "previewImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800",
+    "tags": [
+      "safety",
+      "HSE",
+      "incidents",
+      "compliance",
+      "environment"
+    ],
+    "trending": false,
+    "curatedProducts": null
+  },
+  {
+    "id": "15",
+    "dpIdentifier": "ENGIE-DP-015",
+    "title": "IT Infrastructure & Digital Services Data",
+    "category": "INFORMATION_TECHNOLOGY",
+    "description": "IT infrastructure performance data including system availability, cybersecurity metrics, and digital service utilization with ENGIE IT Intelligence.",
+    "valueProposition": "Unlock insights from IT Infrastructure & Digital Services Data to drive business decisions.",
+    "provider": {
+      "id": "15",
+      "name": "ENGIE Digital",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "DAILY",
+    "lastUpdated": "2024-03-15",
+    "downloadCount": 780,
+    "qualityScore": 92,
+    "rating": 4.5,
+    "ratingsCount": 45,
+    "sampleAvailable": false,
+    "sampleUrl": null,
+    "previewImage": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800",
+    "tags": [
+      "IT",
+      "infrastructure",
+      "cybersecurity",
+      "digital",
+      "systems"
+    ],
+    "trending": false,
+    "curatedProducts": null
+  },
+  {
+    "id": "16",
+    "dpIdentifier": "ENGIE-DP-016",
+    "title": "Energy Transition Research & Innovation Data",
+    "category": "STRATEGY_INNOVATION",
+    "description": "R&D project data including innovation metrics, patent filings, technology readiness levels, and research partnerships with ENGIE Innovation Intelligence.",
+    "valueProposition": "Unlock insights from Energy Transition Research & Innovation Data to drive business decisions.",
+    "provider": {
+      "id": "16",
+      "name": "ENGIE Research & Innovation",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "QUARTERLY",
+    "lastUpdated": "2024-01-15",
+    "downloadCount": 890,
+    "qualityScore": 95,
+    "rating": 4.7,
+    "ratingsCount": 56,
+    "sampleAvailable": true,
+    "sampleUrl": null,
+    "previewImage": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800",
+    "tags": [
+      "innovation",
+      "R&D",
+      "patents",
+      "technology",
+      "research"
+    ],
+    "trending": false,
+    "curatedProducts": {
+      "genies": [
+        {
+          "title": "Innovation Insights Genie",
+          "description": "AI assistant for exploring energy transition trends",
+          "url": "/genies/innovation",
+          "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400"
+        }
+      ]
+    }
+  },
+  {
+    "id": "17",
+    "dpIdentifier": "ENGIE-DP-017",
+    "title": "Legal & Regulatory Compliance Data",
+    "category": "LEGAL",
+    "description": "Regulatory compliance data including permits, licenses, legal cases, and regulatory changes across energy markets with ENGIE Legal Intelligence.",
+    "valueProposition": "Unlock insights from Legal & Regulatory Compliance Data to drive business decisions.",
+    "provider": {
+      "id": "17",
+      "name": "ENGIE Legal",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "MONTHLY",
+    "lastUpdated": "2024-02-28",
+    "downloadCount": 340,
+    "qualityScore": 88,
+    "rating": 4.3,
+    "ratingsCount": 23,
+    "sampleAvailable": false,
+    "sampleUrl": null,
+    "previewImage": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800",
+    "tags": [
+      "legal",
+      "regulatory",
+      "compliance",
+      "permits",
+      "licenses"
+    ],
+    "trending": false,
+    "curatedProducts": null
+  },
+  {
+    "id": "18",
+    "dpIdentifier": "ENGIE-DP-018",
+    "title": "Construction & Project Development Data",
+    "category": "BUSINESS_CONSTRUCTION",
+    "description": "Energy project development data including construction timelines, cost tracking, milestones, and contractor performance with ENGIE Projects Intelligence.",
+    "valueProposition": "Unlock insights from Construction & Project Development Data to drive business decisions.",
+    "provider": {
+      "id": "18",
+      "name": "ENGIE Projects",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "WEEKLY",
+    "lastUpdated": "2024-03-10",
+    "downloadCount": 980,
+    "qualityScore": 91,
+    "rating": 4.5,
+    "ratingsCount": 67,
+    "sampleAvailable": true,
+    "sampleUrl": null,
+    "previewImage": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800",
+    "tags": [
+      "construction",
+      "projects",
+      "development",
+      "contractors",
+      "milestones"
+    ],
+    "trending": false,
+    "curatedProducts": null
+  },
+  {
+    "id": "19",
+    "dpIdentifier": "ENGIE-DP-019",
+    "title": "Energy Balancing & Portfolio Management",
+    "category": "ENERGY_BALANCING",
+    "description": "Energy portfolio balancing data including supply-demand matching, imbalance costs, and optimization metrics with ENGIE Portfolio Intelligence.",
+    "valueProposition": "Unlock insights from Energy Balancing & Portfolio Management to drive business decisions.",
+    "provider": {
+      "id": "19",
+      "name": "ENGIE Portfolio Management",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "HOURLY",
+    "lastUpdated": "2024-03-15",
+    "downloadCount": 1670,
+    "qualityScore": 97,
+    "rating": 4.8,
+    "ratingsCount": 89,
+    "sampleAvailable": true,
+    "sampleUrl": null,
+    "previewImage": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800",
+    "tags": [
+      "balancing",
+      "portfolio",
+      "optimization",
+      "supply-demand",
+      "imbalance"
+    ],
+    "trending": false,
+    "curatedProducts": null
+  },
+  {
+    "id": "20",
+    "dpIdentifier": "ENGIE-DP-020",
+    "title": "Distributed Energy Resources (DER) Analytics",
+    "category": "DECENTRALIZED_ENERGY",
+    "description": "Data from distributed energy resources including rooftop solar, small wind, and on-site generation with ENGIE DER Intelligence.",
+    "valueProposition": "Unlock insights from Distributed Energy Resources (DER) Analytics to drive business decisions.",
+    "provider": {
+      "id": "20",
+      "name": "ENGIE Distributed Solutions",
+      "businessOwner": null,
+      "technicalOwner": null
+    },
+    "frequency": "DAILY",
+    "lastUpdated": "2024-03-14",
+    "downloadCount": 1340,
+    "qualityScore": 93,
+    "rating": 4.6,
+    "ratingsCount": 78,
+    "sampleAvailable": true,
+    "sampleUrl": null,
+    "previewImage": "https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?w=800",
+    "tags": [
+      "DER",
+      "distributed",
+      "rooftop solar",
+      "small wind",
+      "on-site"
+    ],
+    "trending": false,
+    "curatedProducts": null
+  }
+]

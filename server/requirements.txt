@@ -1,0 +1,25 @@
+# ENGIE Data Intelligence Marketplace - Backend Dependencies
+# FastAPI Backend with Databricks Integration
+
+# Web Framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+python-multipart==0.0.19
+python-dotenv==1.0.0
+
+# Databricks SDK for authentication and SQL Warehouse access
+databricks-sdk>=0.61.0
+
+# Database / SQLAlchemy for PostgreSQL/Lakebase
+sqlalchemy==2.0.36
+asyncpg==0.30.0
+
+# HTTP Client
+httpx==0.28.1
+
+# Async file handling
+aiofiles==24.1.0
+
+# Required for SQLAlchemy async
+greenlet==3.1.1

@@ -1,0 +1,40 @@
+# ENGIE Data Intelligence Marketplace - Databricks App Configuration
+# This file configures the application for deployment as a Databricks App
+
+command:
+  - python
+  - -m
+  - uvicorn
+  - server.app.main:app
+  - --host
+  - "0.0.0.0"
+  - --port
+  - "8000"
+
+env:
+  - name: "FASTAPI_ENV"
+    value: "production"
+  - name: "PORT"
+    value: "8000"
+  - name: "HOST"
+    value: "0.0.0.0"
+  - name: "DATASETS_TABLE"
+    value: "elghali_benchekroun.engie_dataproducts"
+  - name: "ACL_TABLE"
+    value: "elghali_benchekroun.engie_dataproducts_acls"
+  - name: "DATABRICKS_WAREHOUSE_ID"
+    valueFrom: "sql-warehouse"
+  - name: "GENIE_SPACE_ID"
+    valueFrom: "genie-space"
+  - name: "PGDATABASE"
+    value: "users"
+  - name: "PGHOST"
+    valueFrom: "lakebase-db"
+  - name: "PGPORT"
+    value: "5432"
+  - name: "PGUSER"
+    value: "135d7a56-2032-47db-93d0-a861e558c65e"
+  - name: "PGINSTANCE_NAME"
+    value: "fe-shared-demo"
+  - name: "COCKPIT_WORKSPACE_URL"
+    value: "dbc-699fbef7-ba33.cloud.databricks.com" 
